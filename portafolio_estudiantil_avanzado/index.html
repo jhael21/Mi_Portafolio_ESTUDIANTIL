@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Portafolio Estudiantil</title>
+    <link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+    <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+    <!-- Botón para alternar tema -->
+    <button id='toggle-theme' class='theme-btn'>Cambiar Tema</button>
+
+    <!-- Portada principal -->
+    <header class='portada'>
+        <h1>UNIVERSIDAD TECNOLÓGICA INDOAMÉRICA</h1>
+        <h2>CARRERA: INGENIERÍA EN SOFTWARE</h2>
+        <h3>NOMBRE: JOEL SINCHIGUANO</h3>
+        <h4>SEMESTRE: PRIMER SEMESTRE</h4>
+    </header>
+
+    <!-- Barra de navegación -->
+    <nav class='navbar'>
+        <ul>
+            <li><a href='#sobre-mi'>Sobre mí</a></li>
+            <li><a href='#materias'>Materias</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección Sobre mí -->
+    <section id='sobre-mi' class='section'>
+        <h2>Sobre mí</h2>
+        <p>Soy un estudiante apasionado por la tecnología y el aprendizaje continuo. Este portafolio muestra mis proyectos por materia.</p>
+    </section>
+
+    <!-- Sección Materias -->
+    <section id='materias' class='section'>
+        <h2>Materias y Proyectos</h2>
+        <div class='materia'>
+            <h3>Física</h3>
+            <img src='fisica.jpg' alt='Imagen de Física' class='img-materia'>
+            <p>Descripción: Proyectos relacionados con experimentos y leyes físicas.</p>
+            <div class='proyecto'>
+                <p>Proyecto: Experimento de movimiento</p>
+                <input type='file' accept='image/*,.pdf' onchange='previewFile(event, "preview-fisica")'>
+                <div id='preview-fisica' class='preview'></div>
+            </div>
+        </div>
+        <div class='materia'>
+            <h3>Matemáticas</h3>
+            <img src='matematicas.jpg' alt='Imagen de Matemáticas' class='img-materia'>
+            <p>Descripción: Resolución de problemas y ecuaciones complejas.</p>
+            <div class='proyecto'>
+                <p>Proyecto: Álgebra y funciones</p>
+                <input type='file' accept='image/*,.pdf' onchange='previewFile(event, "preview-matematicas")'>
+                <div id='preview-matematicas' class='preview'></div>
+            </div>
+        </div>
+        <div class='materia'>
+            <h3>Cultura Digital</h3>
+            <img src='cultura.jpg' alt='Imagen de Cultura Digital' class='img-materia'>
+            <p>Descripción: Creación de contenido multimedia y herramientas digitales.</p>
+            <div class='proyecto'>
+                <p>Proyecto: Diseño de contenido interactivo</p>
+                <input type='file' accept='image/*,.pdf' onchange='previewFile(event, "preview-cultura")'>
+                <div id='preview-cultura' class='preview'></div>
+            </div>
+        </div>
+        <div class='materia'>
+            <h3>Electiva I</h3>
+            <img src='electiva.jpg' alt='Imagen de Electiva I' class='img-materia'>
+            <p>Descripción: Investigación y desarrollo en temas específicos.</p>
+            <div class='proyecto'>
+                <p>Proyecto: Investigación temática</p>
+                <input type='file' accept='image/*,.pdf' onchange='previewFile(event, "preview-electiva")'>
+                <div id='preview-electiva' class='preview'></div>
+            </div>
+        </div>
+    </section>
+
+    <script src='script.js'></script>
+</body>
+</html>
